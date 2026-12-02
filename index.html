@@ -138,29 +138,35 @@
 <section id="usage">
   <div class="wrap">
     <h2>使い方</h2>
-    <div class="table read" style="margin-top:28px">
-      <table>
-        <tr><th>書くこと</th><th>だれが作業するか</th></tr>
-        <tr><td>ふつうに頼む</td><td>Claude が直接操作する</td></tr>
-        <tr><td><code>Codexモード</code></td><td>その会話の中では、以降ずっと Codex に渡す</td></tr>
-        <tr><td><code>Codexモード終了</code></td><td>ふだんの状態に戻る</td></tr>
-        <tr><td>「Codex に頼んで」</td><td>その依頼だけ Codex に渡す</td></tr>
-      </table>
-    </div>
+    <ol class="steps read" style="margin-top:28px">
+      <li>
+        <h3>Cinema 4D でシーンを開く</h3>
+        <p>作業するシーンを開いて、保存しておきます。</p>
+      </li>
+      <li>
+        <h3>Claude Code に日本語で頼む</h3>
+        <p>Claude Code の入力欄に書いて送ります。Claude が Cinema 4D を直接操作します。</p>
+        <div class="code"><pre>Cinema 4D の Cube を Y 方向に 50cm 上へ動かして。ほかは変えないで。</pre><button class="copy">コピー</button></div>
+      </li>
+      <li>
+        <h3>Codex に任せたいときは「Codexモード」</h3>
+        <p>文の最初に「Codexモード」と書くと、その会話では以降ずっと Codex が作業します。進み具合は作業モニターに出ます。</p>
+        <div class="code"><pre>Codexモード。Cinema 4D の Cube を Y 方向に 50cm 上へ動かして。ほかは変えないで。</pre><button class="copy">コピー</button></div>
+        <p style="margin-top:12px">戻すときは「Codexモード終了」。1 回だけ任せるときは、文に「Codex に頼んで」とそえます。</p>
+      </li>
+      <li>
+        <h3>結果を受け取る</h3>
+        <p>Claude が、変えたもの・変えていないもの・残りの作業をまとめて返します。元に戻すときは Cinema 4D で Ctrl + Z。</p>
+      </li>
+    </ol>
 
-    <div class="grid2" style="margin-top:12px">
-      <div class="card">
-        <h3>頼み方のコツ</h3>
-        <ul class="plain small" style="margin-top:10px">
-          <li>名前は画面の表示どおりに書く</li>
-          <li>数字には単位と向き(「Y 方向に 100cm」)</li>
-          <li>やらないことも書く(「ほかは変えない」)</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>例</h3>
-        <div class="code"><pre>Codexモード。Cinema 4D の PuzzleCube を Y 方向に 50cm 上へ動かして。ほかは変えず、保存もしないで。</pre><button class="copy">コピー</button></div>
-      </div>
+    <div class="card read" style="margin-top:8px">
+      <h3>頼み方のコツ</h3>
+      <ul class="plain small" style="margin-top:10px">
+        <li>名前は画面の表示どおりに書く</li>
+        <li>数字には単位と向きをつける(「少し上」ではなく「Y 方向に 100cm」)</li>
+        <li>やらないことも書く(「ほかは変えない」「保存しない」)</li>
+      </ul>
     </div>
   </div>
 </section>
