@@ -58,7 +58,7 @@
         <tr><th>もの</th><th>条件</th></tr>
         <tr><td>Windows</td><td>11</td></tr>
         <tr><td><a href="https://claude.com/claude-code">Claude Code</a></td><td>Claude のアカウントでサインイン</td></tr>
-        <tr><td><a href="https://developers.openai.com/codex">Codex</a></td><td>ChatGPT のアカウントでサインイン(無料版でも可)</td></tr>
+        <tr><td><a href="https://developers.openai.com/codex">Codex</a></td><td>なければ自動で入ります。ログインは ChatGPT のアカウントで自分で行います(無料版でも可)</td></tr>
         <tr><td><a href="https://nodejs.org/">Node.js</a></td><td>24 以上</td></tr>
       </table>
     </div>
@@ -93,6 +93,11 @@
       <li>
         <h3>材料をダウンロード</h3>
         <div class="code"><pre>$z = "$env:TEMP\c4dcc.zip"; Invoke-WebRequest https://github.com/pooh9135/cinema4d-claude-codex/archive/refs/heads/main.zip -OutFile $z; Expand-Archive $z "$env:TEMP\c4dcc" -Force; Set-Location "$env:TEMP\c4dcc\cinema4d-claude-codex-main"</pre><button class="copy">コピー</button></div>
+      </li>
+      <li>
+        <h3>Codex を入れてログインする(入っていれば飛ばす)</h3>
+        <div class="code"><pre>npm install -g @openai/codex; codex login</pre><button class="copy">コピー</button></div>
+        <p style="margin-top:12px">ブラウザが開くので、ChatGPT のアカウントでログインします。</p>
       </li>
       <li>
         <h3>Claude Code に Codex プラグインを入れる</h3>

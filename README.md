@@ -17,6 +17,6 @@ Claude Code に頼むと Codex が Cinema 4D を操作し、結果を Claude が
 
 ## 動作環境
 
-Windows 11、Cinema 4D 2026 以上、Claude Code、Codex、Node.js 24 以上。
+Windows 11、Cinema 4D 2026 以上、Claude Code、Node.js 24 以上。Codex CLI は、入っていなければ自動インストールで入れます(ログインは ChatGPT のアカウントで本人が行う)。
 
 このリポジトリは個人が作った非公式のものです。Maxon、Anthropic、OpenAI とは関係ありません。
