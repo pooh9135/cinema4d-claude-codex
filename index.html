@@ -16,7 +16,6 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#">C4D<span>×</span>Claude<span>×</span>Codex</a>
     <nav>
       <a href="#install">インストール</a>
       <a href="#usage">使い方</a>
@@ -29,9 +28,7 @@
 <main>
 
 <div class="wrap hero">
-  <span class="eyebrow">Windows 11 · Cinema 4D 2026 以上</span>
   <h1>Claude に頼むと、Codex が Cinema 4D を動かす。</h1>
-  <p>日本語で頼むだけで、Codex が Cinema 4D を操作し、結果を Claude が確かめてまとめて返します。Codex が何をしているかは、作業モニターで見られます。</p>
   <div class="actions">
     <button class="btn primary" data-copy="#auto-prompt">インストール用の文をコピー</button>
     <a class="btn ghost" href="#install">手順を見る →</a>
@@ -43,60 +40,55 @@
     <div class="node"><div class="num">03</div><div class="name">Codex</div><div class="role">実際に作業する</div></div>
     <div class="node"><div class="num">04</div><div class="name">Cinema 4D</div><div class="role">MCP で操作される</div></div>
   </div>
-  <p class="flow-note">結果は逆の順で戻ります。作業モニターが、その間の Codex の動きを見せます。</p>
 </div>
 
 <section id="install">
   <div class="wrap">
-    <div class="label">01 / INSTALL</div>
     <h2>インストール</h2>
-    <p class="lead">Claude Code に 1 文を貼るだけで、ほとんど自動で終わります。</p>
 
-    <div class="card accent read">
+    <div class="card accent read" style="margin-top:28px">
       <h3>Claude Code に、この文を貼って送る</h3>
       <div class="code big" id="auto-prompt"><pre>次のページの手順に従って、このPCにインストールしてください。https://pooh9135.github.io/cinema4d-claude-codex/install-for-claude.md</pre><button class="copy">コピー</button></div>
-      <p class="muted small" style="margin-top:16px">Claude Code が PC の状態を確かめ、つなぎ方を質問し、変える内容を見せて OK を待ちます。Cinema 4D の画面操作など、あなたにしかできないことは、そのつど案内されます。</p>
     </div>
 
     <div style="height:48px"></div>
     <h3>先に入れておくもの</h3>
     <div class="table read" style="margin-top:12px">
       <table>
-        <tr><th>もの</th><th>メモ</th></tr>
+        <tr><th>もの</th><th>条件</th></tr>
+        <tr><td>Windows</td><td>11</td></tr>
         <tr><td><a href="https://claude.com/claude-code">Claude Code</a></td><td>Claude のアカウントでサインイン</td></tr>
         <tr><td><a href="https://developers.openai.com/codex">Codex</a></td><td>ChatGPT のアカウントでサインイン(無料版でも可)</td></tr>
         <tr><td><a href="https://nodejs.org/">Node.js</a></td><td>24 以上</td></tr>
-        <tr><td>Cinema 4D</td><td>公式版は 2026.4 以上、有志版は 2026.0 以上</td></tr>
       </table>
     </div>
 
     <div style="height:48px"></div>
-    <h3>つなぎ方は 2 種類。どちらか片方だけ使う</h3>
+    <h3>つなぎ方(どちらか片方だけ使う)</h3>
     <div class="grid2" style="margin-top:12px">
       <div class="card">
         <h3>A. 公式版 <span class="badge">未確認</span></h3>
-        <p class="muted small">Maxon が Cinema 4D に入れている MCP。追加のインストールは不要です。</p>
         <ul class="spec">
+          <li><span>作った人</span><span>Maxon</span></li>
           <li><span>Cinema 4D</span><span>2026.4 以上</span></li>
-          <li><span>合言葉</span><span>Cinema 4D が自動で作る</span></li>
+          <li><span>追加のインストール</span><span>なし</span></li>
           <li><span>設定</span><span>Cinema 4D の画面で行う</span></li>
         </ul>
       </div>
       <div class="card">
         <h3>B. 有志版 <span class="badge ok">動作確認済み</span></h3>
-        <p class="muted small"><a href="https://github.com/kumoproductions/mcp-cinema4d">kumoproductions/mcp-cinema4d</a>。Maxon とは無関係の有志が作ったものです。</p>
         <ul class="spec">
+          <li><span>作った人</span><span><a href="https://github.com/kumoproductions/mcp-cinema4d">kumoproductions</a></span></li>
           <li><span>Cinema 4D</span><span>2026.0 以上</span></li>
-          <li><span>合言葉</span><span>インストール時に自動で作る</span></li>
+          <li><span>追加のインストール</span><span>プラグイン 1 つ</span></li>
           <li><span>設定</span><span>すべて自動</span></li>
         </ul>
       </div>
     </div>
-    <p class="muted small" style="margin-top:14px">両方を同時に登録すると、AI がどちらを使うか混乱します。</p>
 
     <div style="height:56px"></div>
     <h3>手動で入れる場合</h3>
-    <p class="muted small">命令は Windows の PowerShell に貼って実行します。</p>
+    <p class="muted small">命令は PowerShell に貼って実行します。</p>
     <ol class="steps read" style="margin-top:24px">
       <li>
         <h3>材料をダウンロード</h3>
@@ -132,12 +124,12 @@
       </li>
       <li>
         <h3>決まりごとと作業モニターを入れる</h3>
-        <p>決まりごとは Claude 用メモ(<code>.claude\CLAUDE.md</code>)の最後に追記されます。元の内容は控えが残ります。</p>
+        <p>決まりごとは <code>.claude\CLAUDE.md</code> の最後に追記されます。元の内容は控えが残ります。</p>
         <div class="code"><pre>.\tools\install\install-claude-rules.ps1; .\tools\install\install-monitor.ps1</pre><button class="copy">コピー</button></div>
       </li>
       <li>
         <h3>起動し直して確かめる</h3>
-        <p>Cinema 4D を先に起動し、Claude Code と Codex を完全に終了してから起動し直します。Claude Code に「Cinema 4D のシーンのオブジェクトを一覧にして」と頼みます。</p>
+        <p>Cinema 4D を先に起動し、Claude Code と Codex を起動し直してから、Claude Code に「Cinema 4D のシーンのオブジェクトを一覧にして」と頼みます。</p>
       </li>
     </ol>
   </div>
@@ -145,10 +137,8 @@
 
 <section id="usage">
   <div class="wrap">
-    <div class="label">02 / USAGE</div>
     <h2>使い方</h2>
-    <p class="lead">ふだんは Claude が直接 Cinema 4D を操作します。Codex に任せたいときだけ、合言葉で切りかえます。</p>
-    <div class="table read">
+    <div class="table read" style="margin-top:28px">
       <table>
         <tr><th>書くこと</th><th>だれが作業するか</th></tr>
         <tr><td>ふつうに頼む</td><td>Claude が直接操作する</td></tr>
@@ -165,7 +155,6 @@
           <li>名前は画面の表示どおりに書く</li>
           <li>数字には単位と向き(「Y 方向に 100cm」)</li>
           <li>やらないことも書く(「ほかは変えない」)</li>
-          <li>大事な作品は複製で試す</li>
         </ul>
       </div>
       <div class="card">
@@ -178,9 +167,8 @@
 
 <section id="monitor">
   <div class="wrap">
-    <div class="label">03 / MONITOR</div>
     <h2>作業モニター</h2>
-    <p class="lead">Codex が今なにをしているかを、日本語の状態だけで見せる小さなウィンドウです。デスクトップの「Codexの作業モニター」から開きます。</p>
+    <p class="lead">Codex の作業の状態を表示します。デスクトップの「Codexの作業モニター」から開きます。</p>
     <div class="table read">
       <table>
         <tr><th>表示</th><th>意味</th></tr>
@@ -191,14 +179,14 @@
         <tr><td>考え中</td><td>Codex が考えている間だけ、一番下に出る</td></tr>
       </table>
     </div>
-    <p class="muted small" style="margin-top:16px">「設定」ボタンで Codex のモデルと考える深さを変えられます。モニターは記録を読むだけで、Codex や Cinema 4D の操作はしません。依頼の中身やプログラムの中身も表示しません。</p>
+    <p class="muted small" style="margin-top:16px">「設定」ボタンで、Codex のモデルと考える深さを変えられます。</p>
   </div>
 </section>
 
 <section id="trouble">
   <div class="wrap read">
-    <div class="label">04 / TROUBLESHOOTING</div>
     <h2>困ったとき</h2>
+    <div style="height:16px"></div>
     <details><summary>Cinema 4D につながらない</summary><div class="body">Cinema 4D を先に起動し、Claude Code と Codex を完全に終了してから起動し直します。有志版は、コンソールに <code>listening on</code> が出ているか確かめます。</div></details>
     <details><summary>しばらく使ったあと、急につながらなくなった</summary><div class="body">有志版のプラグインが止まることがあります。シーンを保存して、Cinema 4D を起動し直します。</div></details>
     <details><summary>Codex が変更の途中で止まる</summary><div class="body">確認待ちの設定がありません。<code>configure-codex-approval.ps1</code> を実行します。</div></details>
@@ -210,7 +198,6 @@
 
 <section id="safety">
   <div class="wrap read">
-    <div class="label">05 / SAFETY</div>
     <h2>安全のために</h2>
     <ul class="plain">
       <li>作業の前に保存する。大事な作品は複製で試す</li>
@@ -226,7 +213,7 @@
 
 <footer>
   <div class="wrap">
-    <p>個人が作った非公式のガイドです。Maxon、Anthropic、OpenAI とは関係ありません。有志版 MCP は <a href="https://github.com/kumoproductions/mcp-cinema4d">kumoproductions/mcp-cinema4d</a>、Codex プラグインは <a href="https://github.com/openai/codex-plugin-cc">openai/codex-plugin-cc</a> を使っています。</p>
+    <p>非公式のガイドです。Maxon、Anthropic、OpenAI とは関係ありません。</p>
     <p><a href="https://github.com/pooh9135/cinema4d-claude-codex">GitHub リポジトリ</a> · <a href="install-for-claude.md">Claude Code 向け手順書</a></p>
   </div>
 </footer>
