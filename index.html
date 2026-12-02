@@ -174,18 +174,41 @@
 <section id="monitor">
   <div class="wrap">
     <h2>作業モニター</h2>
-    <p class="lead">Codex の作業の状態を表示します。デスクトップの「Codexの作業モニター」から開きます。</p>
-    <div class="table read">
-      <table>
-        <tr><th>表示</th><th>意味</th></tr>
-        <tr><td>● 作業中 / 待機中</td><td>Codex が動いているかどうか(右上)</td></tr>
-        <tr><td class="warm">依頼・指示</td><td>受け取った依頼と、Cinema 4D に出した指示。右に ✓ 成功 / ✕ 失敗</td></tr>
-        <tr><td class="cool">結果・経過</td><td>Codex の報告</td></tr>
-        <tr><td>Claude</td><td>Claude が返事を書いているか、書き終えたか</td></tr>
-        <tr><td>考え中</td><td>Codex が考えている間だけ、一番下に出る</td></tr>
-      </table>
-    </div>
-    <p class="muted small" style="margin-top:16px">「設定」ボタンで、Codex のモデルと考える深さを変えられます。</p>
+    <ol class="steps read" style="margin-top:28px">
+      <li>
+        <h3>開く</h3>
+        <p>デスクトップの「Codexの作業モニター」をダブルクリックします。Claude Code の横に、開いたままにしておきます。</p>
+      </li>
+      <li>
+        <h3>見る</h3>
+        <div class="shot-row">
+          <img class="shot" src="assets/monitor.png" alt="作業モニターの画面。右上に作業中、その下に依頼・指示・結果・完了・Claude の行、一番下に考え中が並ぶ" loading="lazy">
+          <ul class="legend">
+            <li><b>右上</b>「作業中」なら Codex が動いている。「待機中」なら止まっている</li>
+            <li><b class="warm">依頼・指示</b>Codex が受けた依頼と、Cinema 4D に出した指示。右に ✓ 成功 / ✕ 失敗</li>
+            <li><b class="cool">経過・結果</b>Codex の報告</li>
+            <li><b>完了</b>Codex の作業が終わった</li>
+            <li><b>Claude</b>Claude が返事を書いているか、書き終えたか</li>
+            <li><b>一番下</b>「考え中」は、Codex が考えている間だけ出る</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <h3>モデルと考える深さを変える</h3>
+        <div class="shot-row">
+          <img class="shot" src="assets/monitor-settings.png" alt="作業モニターの設定画面。モデルと考える深さを選んで保存する" loading="lazy">
+          <ul class="legend">
+            <li><b>1</b>右上の「設定」を押す</li>
+            <li><b>2</b>モデルと考える深さを選ぶ。迷ったら「ふつう」</li>
+            <li><b>3</b>「保存」を押す。次の作業から使われる</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <h3>閉じる</h3>
+        <p>ウィンドウを閉じるだけです。Codex の作業には影響しません。</p>
+      </li>
+    </ol>
   </div>
 </section>
 
