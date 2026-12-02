@@ -33,7 +33,7 @@ body {
 a { color: var(--paper); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 808px; margin: 0 auto; padding: 0 24px; }
 .read { max-width: 760px; }
 
 /* ---------- ナビ ---------- */
