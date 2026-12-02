@@ -165,7 +165,7 @@ footer a { color: var(--fog); }
 
 /* ---------- 画面の画像と説明 ---------- */
 .shot-row { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 14px; }
-.shot { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--graphite); }
+.shot { width: 100%; max-width: 300px; height: auto; display: block; border-radius: 12px; border: 1px solid var(--graphite); }
 .legend { list-style: none; padding: 0; margin: 0; }
 .legend li { padding: 10px 0; border-top: 0.5px solid var(--graphite); color: var(--fog); font-size: 14px; line-height: 1.7; }
 .legend li:first-child { border-top: 0; padding-top: 0; }
