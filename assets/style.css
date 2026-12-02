@@ -8,7 +8,7 @@
   --fog: #8a8f98;
   --mist: #d0d6e0;
   --paper: #ffffff;
-  --accent: #e4f222;
+  --accent: #2f5bea;
   --warm: #e0a86e;
   --cool: #8cb4de;
   --ok: #4cc26a;
@@ -66,8 +66,8 @@ nav a:hover { color: var(--paper); background: rgba(255, 255, 255, 0.05); text-d
   font-size: 14px; font-weight: 500; letter-spacing: -0.011em; border-radius: 6px;
   padding: 10px 16px; cursor: pointer; border: 0; text-decoration: none !important;
 }
-.btn.primary { background: var(--accent); color: var(--void); }
-.btn.primary:hover { filter: brightness(1.08); }
+.btn.primary { background: var(--accent); color: var(--paper); }
+.btn.primary:hover { filter: brightness(1.12); }
 .btn.ghost { background: transparent; color: var(--mist); border: 1px solid var(--graphite); }
 .btn.ghost:hover { border-color: var(--smoke); color: var(--paper); }
 
