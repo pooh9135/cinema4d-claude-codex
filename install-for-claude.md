@@ -15,7 +15,8 @@
 
 ## 手順 1: 状態を確かめる(変更しない)
 
-- `claude --version`、`node --version`(24 以上)。足りなければ、インストール方法を伝えて止める。
+- `node --version`(24 以上)。足りなければ、インストール方法を伝えて止める。
+- `claude --version`。なければ手順 2 の一覧に「Claude Code の CLI を入れる」を入れる(デスクトップアプリだけの人は、この命令がない)。
 - `codex --version`。なければ手順 2 の一覧に「Codex CLI を入れる」を入れる。
 - `codex login status`。ログインしていなければ、手順 3B で案内する。
 - Cinema 4D の版(`C:\Program Files\Maxon Cinema 4D *`)
@@ -33,7 +34,7 @@
 実際に行うものだけを見せる。
 
 1. このリポジトリを一時フォルダにダウンロードする
-2. Codex CLI(@openai/codex)を入れる(入っていなければ)。ChatGPT のアカウントでのログインはユーザーが行う(無料版でも可)
+2. Claude Code の CLI(@anthropic-ai/claude-code)と Codex CLI(@openai/codex)のうち、ないものを入れる。Codex の ChatGPT のアカウントでのログインはユーザーが行う(無料版でも可)
 3. Claude Code に Codex プラグイン(openai/codex-plugin-cc)を入れる
 4. B: ブリッジを Cinema 4D の plugins フォルダに置く、合言葉を作る、Codex と Claude Code に登録する
 5. A: Cinema 4D の画面での操作を案内する
@@ -47,15 +48,19 @@
 $z = "$env:TEMP\c4dcc.zip"; Invoke-WebRequest https://github.com/pooh9135/cinema4d-claude-codex/archive/refs/heads/main.zip -OutFile $z -UseBasicParsing; Expand-Archive $z "$env:TEMP\c4dcc" -Force; $repo = "$env:TEMP\c4dcc\cinema4d-claude-codex-main"
 ```
 
-## 手順 3B: Codex CLI(入っていてログイン済みなら飛ばす)
+## 手順 3B: Claude Code の CLI と Codex CLI(入っていてログイン済みなら飛ばす)
 
-入っていなければ入れて、入ったことを確かめる。
+入っていないものだけを入れて、入ったことを確かめる。
+
+```powershell
+npm install -g @anthropic-ai/claude-code; claude --version
+```
 
 ```powershell
 npm install -g @openai/codex; codex --version
 ```
 
-`codex` が見つからなければ、Claude Code を起動し直してもらってから続ける。
+`claude` や `codex` が見つからなければ、Claude Code を起動し直してもらってから続ける。
 
 ログインしていなければ、ユーザーに PowerShell を開いて `codex login` を実行し、ブラウザで ChatGPT のアカウントにログインしてもらう(無料版でも可)。終わったら知らせてもらい、`codex login status` で確かめる。ログインの操作は代わりに行わない。
 
